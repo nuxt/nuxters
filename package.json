@@ -10,21 +10,21 @@
   "dependencies": {
     "@octokit/plugin-paginate-rest": "^16.0.0",
     "@octokit/plugin-retry": "^8.1.1",
-    "fflate": "^0.8.3",
-    "octokit": "^5.0.5"
+    "fflate": "^0.8.4",
+    "octokit": "^5.0.7"
   },
   "devDependencies": {
     "@nuxt/eslint-config": "^1.17.0",
-    "@types/node": "^26.6.11",
-    "eslint": "^10.16.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.31.0",
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "^26.13.1",
+      "version": "^26.15.1",
       "onFail": "download"
     }
   }
